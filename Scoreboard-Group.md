@@ -1,0 +1,2 @@
+10/10/16
+Met in Dirac to investigate ways of implementing the scoreboard. Also discussed ways of connecting to game center. Couldn't add any functionality due to not having Xcode 8. Will regroup and add components once we have Xcode 8
