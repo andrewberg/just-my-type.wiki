@@ -1,4 +1,8 @@
 10/10/16
 Met in Dirac to investigate ways of implementing the scoreboard. Also discussed ways of connecting to game center. Couldn't add any functionality due to not having Xcode 8. Will regroup and add components once we have Xcode 8.
+
 10/14/16 Got the scoreboard to work, but then messed to up trying to upload to github going to restart tommorow.
+
 10/15/16 Reworked the scoreboard, also added code to make the high score not disappear when app closes. Haven't tried to upload to github again in fear of messing up code seeking group members help.
+
+10/18/16 Went to Dirac to talk about the requirements for milestone 3 and getting all the documentation together.
