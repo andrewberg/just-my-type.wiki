@@ -11,7 +11,7 @@ Asa Jenkins and Jorge Gonzalez - animations
 
 We discussed our progress as pairs. The basic user setup and menus are implemented. The app icon has been designed. The typing test is working at a basic level. The high scores board will be completed soon.
 
-**Team Meeting @ Dirac 10/13 5-6pm*
+**Team Meeting @ Dirac 10/13 5-6pm**
 
 We discussed what still needs to be done for milestone 3 and divided up the remaining work.
 We still need to complete unit tests, the README.txt file needs to be updated, and the progress report needs to be finished.
