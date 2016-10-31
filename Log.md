@@ -16,3 +16,7 @@ We discussed our progress as pairs. The basic user setup and menus are implement
 We discussed what still needs to be done for milestone 3 and divided up the remaining work.
 We still need to complete unit tests, the README.txt file needs to be updated, and the progress report needs to be finished.
 Everyone is doing well on completing their current user stories and working with their partners.
+
+**Team Meeting @ Dirac 10/20 5-6pm**
+
+We discussed the new requirements for milestone 4 and reviewed the pdf. Also we talked about the new user stories we plan to implement and the direction we still see the app going.
