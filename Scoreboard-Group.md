@@ -8,3 +8,5 @@ Met in Dirac to investigate ways of implementing the scoreboard. Also discussed 
 10/18/16 Went to Dirac to talk about the requirements for milestone 3 and getting all the documentation together.
 
 10/23/16 Failed Merge of the scoreboard storyboard with master branch, must find out the problem and retry to merge
+
+Trying to figure out how to bring up scoreboard scene on completion of the game.
