@@ -17,16 +17,14 @@ Goals:
 * Added getNextWord()
 * Added makeNextWordCurWord()
 * Changed getRandomWord() to edit the next_word instead of cur_word
-
 * BUGFIXES:
 * * WordList.txt had an extra line at the bottom causing the TypingTest
 * to load a blank into the array
-
 * TODO:
 * Words per minute
 
 ## (11/5) WPM Update
-* WPM Update  Added resetTotalWords()
+* Added resetTotalWords()
 * Added timer to TTViewController
 * Added wpm and timer labels to TTViewController
 * Refactored the block of code in TTViewController to updatelabels()
