@@ -20,3 +20,7 @@ Everyone is doing well on completing their current user stories and working with
 **Team Meeting @ Dirac 10/20 5-6pm**
 
 We discussed the new requirements for milestone 4 and reviewed the pdf. Also we talked about the new user stories we plan to implement and the direction we still see the app going.
+
+**Team Meeting @ Dirac 10/27 5-6pm**
+
+Discussed how project as a whole was going and what we need to keep our iteration progress on track.  Allowed us to readjust, reviewed some code that had been written since last meeting.
