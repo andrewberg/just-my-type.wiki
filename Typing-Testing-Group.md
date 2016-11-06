@@ -26,7 +26,7 @@ Goals:
 * Words per minute
 
 ## (11/5) WPM Update
-* WPM Update * Added resetTotalWords()
+* WPM Update  Added resetTotalWords()
 * Added timer to TTViewController
 * Added wpm and timer labels to TTViewController
 * Refactored the block of code in TTViewController to updatelabels()
