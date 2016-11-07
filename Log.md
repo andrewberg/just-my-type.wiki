@@ -24,3 +24,7 @@ We discussed the new requirements for milestone 4 and reviewed the pdf. Also we 
 **Team Meeting @ Dirac 10/27 5-6pm**
 
 Discussed how project as a whole was going and what we need to keep our iteration progress on track.  Allowed us to readjust, reviewed some code that had been written since last meeting.
+
+**Team Meeting @ Dirac 11/3 5-6pm**
+
+Worked on getting things together before deadline for Milestone 4.  Discussed moving forward and what to do for wrap up in Milestone 5.
