@@ -10,3 +10,5 @@ Met in Dirac to investigate ways of implementing the scoreboard. Also discussed 
 10/23/16 Failed Merge of the scoreboard storyboard with master branch, must find out the problem and retry to merge
 
 Trying to figure out how to bring up scoreboard scene on completion of the game. Going to implement code on thursday 
+
+Going to Implement a Basketball game that shoots a basketball every time a word is typed right and at the last 5 seconds your shots are three pointers. Probably a 30 second game. Background is a basketball court. 
