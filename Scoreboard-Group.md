@@ -12,3 +12,5 @@ Met in Dirac to investigate ways of implementing the scoreboard. Also discussed 
 Trying to figure out how to bring up scoreboard scene on completion of the game. Going to implement code on thursday 
 
 Going to Implement a Basketball game that shoots a basketball every time a word is typed right and at the last 5 seconds your shots are three pointers. Probably a 30 second game. Background is a basketball court. 
+
+11/9/16 Ended up getting a basketball background and a ball to move animation
