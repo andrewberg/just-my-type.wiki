@@ -1,3 +1,5 @@
+##Asa Jenkins and Jorge Gonzalez
+
 10/12 - Met in Dirac to discuss and reserach possible animation designs.
 
 10/18 - Added animations to word label in Typing Test.
