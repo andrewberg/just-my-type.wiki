@@ -10,7 +10,7 @@
 ###As a user, I want to be able to easily navigate throughout the application.
 
 ##User Story #4
-
+As a user I want a fun single player game that isn't fully dependent on typing and words per minute being consistent
 
 
 
