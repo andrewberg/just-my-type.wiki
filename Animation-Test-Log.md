@@ -14,4 +14,8 @@
 
 11/28 - Updated text labels on balloons and added graphics to text.
 
+11/29 - User can now pop any balloon, and earn points from them.
+
+11/29 - Added timer and game score as well as leaderboard functionality.
+
 
