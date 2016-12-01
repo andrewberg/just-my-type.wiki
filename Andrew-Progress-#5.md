@@ -6,7 +6,9 @@
 * Parsed the JSON from the Flask GET requests in the SQLite database.
 * Implemented the Flask app in an Apache webserver on a cloud hosted Ubuntu VM.
 * Implemented this for all game modes: TypingTest, Racecar, AntGame, Basketball, and BalloonGame
+
 # Scoreboards
 * Implemented a locally stored average for WPM and highest WPM for the Scoreboard
+
 # TypingTest
 * Added a Shakespeare option to the TypingTest in which sentences are provided to the user so that they can change up their TypingTest experience
