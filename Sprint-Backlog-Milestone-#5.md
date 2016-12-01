@@ -4,7 +4,7 @@ User Story #1 I want a way to track the scores for myself and for other users of
 
 User Story #2 I want a way to play the game, but without being restricted by the order of words
 
-User Story #3 I want a way to see my typing progress in realtime. 
+User Story #3 I want a way to see my typing progress in realtime, but not using numbers. 
 
 User Story #4 I want to have a fun single player game that isnt soley dependent on wpm
 
