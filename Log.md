@@ -37,6 +37,6 @@ Planned out everyones part for Milestone 5. Disscused specifics of different gam
 
 Discussed no longer being able to connect to Game Center. Planned out how to make the leaderboards now that they will no longer be handled by Game Center. Decided on how to build backend for leaderboards.
 
-**Team meeting @ Dirac 11/24 5-6pm**
+**Team meeting @ Dirac 11/22 5-6pm**
 
 Discussed how to finish implementing the game modes that still needed to be implemented. Discussed bugs that had been found by various group members and how to fix them.
