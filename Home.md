@@ -11,3 +11,6 @@ _Members:_
 * Michael Chung
 * Andre De Greef
 * Richard Nelson
+
+Final release:
+https://raw.githubusercontent.com/andrewberg/just-my-type/master/milestone5-JustMyType.zip/
