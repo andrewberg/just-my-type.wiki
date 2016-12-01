@@ -14,3 +14,14 @@ Trying to figure out how to bring up scoreboard scene on completion of the game.
 Going to Implement a Basketball game that shoots a basketball every time a word is typed right and at the last 5 seconds your shots are three pointers. Probably a 30 second game. Background is a basketball court. 
 
 11/9/16 Ended up getting a basketball background and a ball to move animation
+
+First Scoreboard was scrapped for the leader boards made by Andrew.
+
+All attention was turned to making the basketball game.
+
+11/12/16 Started to research how to make a hackintosh and looked into an ios development course
+
+11/16/16 Got a hardrive and downloaded Osx and Xcode on personal computer
+
+11/20/16 finished the planned background for the basketball game and implemented the typing test based on the original
+11/28/16 finished the animation up by splitting a gif and syncing the the while loop to display images when each answer is correct so a Basketball shoots when you type a correct word
